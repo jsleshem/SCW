@@ -3,22 +3,21 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Slate &amp; Co. | AI Solutions</title>
-  <meta name="description" content="We help real estate, financial services, and manufacturing firms turn AI into results.">
-  <meta property="og:title" content="Slate &amp; Co. | AI Solutions">
-  <meta property="og:description" content="We help real estate, financial services, and manufacturing firms put AI to work.">
+  <title>Slate &amp; Co. | Solutions Engineering</title>
+  <meta name="description" content="Claude-certified solutions engineers. We scope, design, build, test, and hand off software and AI solutions.">
+  <meta property="og:title" content="Slate &amp; Co. | Solutions Engineering">
+  <meta property="og:description" content="Claude-certified solutions engineers who scope, design, build, and hand off software and AI solutions.">
   <meta property="og:type" content="website">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Manrope:wght@300;400;500;600&display=swap" rel="stylesheet">
 
   <style>
-    /* ---------- Tokens ---------- */
     :root {
-      --slate: #5f768d;        /* hero, buttons (white text passes WCAG AA) */
+      --slate: #5f768d;
       --slate-hover: #4e6479;
-      --label: #566d84;        /* eyebrows and small labels on light backgrounds */
+      --label: #566d84;
       --ink: #12171d;
       --muted: #4f5c69;
       --soft: #f0f3f7;
@@ -28,20 +27,16 @@
       --header-h: 77px;
       --pad: clamp(20px, 2vw, 28px);
       --font: "Manrope", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+      --mono: "JetBrains Mono", ui-monospace, "SF Mono", Menlo, Consolas, monospace;
     }
 
-    /* ---------- Base ---------- */
     *, *::before, *::after { box-sizing: border-box; }
     html { scroll-behavior: smooth; }
     @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
     body {
-      margin: 0;
-      font-family: var(--font);
-      font-weight: 400;
-      color: var(--ink);
-      background: var(--white);
-      -webkit-font-smoothing: antialiased;
-      line-height: 1.5;
+      margin: 0; font-family: var(--font); font-weight: 400;
+      color: var(--ink); background: var(--white);
+      -webkit-font-smoothing: antialiased; line-height: 1.5;
     }
     img { display: block; max-width: 100%; height: auto; }
     a { color: inherit; }
@@ -57,65 +52,44 @@
     }
     .skip:focus { top: 12px; }
 
-    /* ---------- Header ---------- */
-    .site-header {
-      position: sticky; top: 0; z-index: 20;
-      background: var(--white);
-      min-height: var(--header-h);
-    }
+    /* Header */
+    .site-header { position: sticky; top: 0; z-index: 20; background: var(--white); min-height: var(--header-h); }
     .bar {
-      min-height: var(--header-h);
-      display: grid;
-      grid-template-columns: 1fr auto 1fr;
-      align-items: center;
-      gap: 16px;
+      min-height: var(--header-h); display: grid;
+      grid-template-columns: 1fr auto 1fr; align-items: center; gap: 16px;
     }
-    .brand {
-      font-size: 1.4rem; font-weight: 500; letter-spacing: -0.01em;
-      text-decoration: none; color: var(--ink); justify-self: start;
-    }
-    .nav { display: flex; gap: 40px; }
+    .brand { font-size: 1.4rem; font-weight: 500; letter-spacing: -0.01em; text-decoration: none; color: var(--ink); justify-self: start; }
+    .nav { display: flex; gap: 32px; }
     .nav a { text-decoration: none; font-size: 1.05rem; color: var(--muted); }
     .nav a:hover { color: var(--ink); }
     .btn-contact {
-      justify-self: end;
-      background: var(--slate); color: var(--white);
-      font-size: 1.05rem; font-weight: 500; text-decoration: none;
-      padding: 12px 22px;
+      justify-self: end; background: var(--slate); color: var(--white);
+      font-size: 1.05rem; font-weight: 500; text-decoration: none; padding: 12px 22px;
     }
     .btn-contact:hover { background: var(--slate-hover); }
 
-    /* ---------- Hero ---------- */
+    /* Hero */
     .hero { background: var(--slate); color: var(--white); }
     .hero .wrap {
-      display: grid;
-      grid-template-columns: 1.15fr 1fr;
-      align-items: center;
-      gap: 48px;
-      min-height: 646px;
-      padding-block: 80px;
+      display: grid; grid-template-columns: 1.15fr 1fr; align-items: center;
+      gap: 48px; min-height: 646px; padding-block: 80px;
     }
     .hero-eyebrow {
-      font-size: 1.1rem; font-weight: 400;
-      letter-spacing: 0.16em; text-transform: uppercase;
-      margin-bottom: 36px;
+      font-family: var(--mono); font-size: 0.9rem; font-weight: 500;
+      letter-spacing: 0.14em; text-transform: uppercase; margin-bottom: 32px;
     }
     .hero h1 {
-      font-size: clamp(2.5rem, 4.6vw, 3.7rem);
-      font-weight: 500; line-height: 1.16; letter-spacing: -0.03em;
-      max-width: 9.5em;
+      font-size: clamp(2.5rem, 4.6vw, 3.7rem); font-weight: 500;
+      line-height: 1.16; letter-spacing: -0.03em; max-width: 12em;
     }
     .hero-lede {
-      font-size: clamp(1.05rem, 1.5vw, 1.25rem);
-      font-weight: 300; line-height: 1.55;
-      max-width: 25em; margin-top: 36px;
+      font-size: clamp(1.05rem, 1.5vw, 1.25rem); font-weight: 300; line-height: 1.55;
+      max-width: 28em; margin-top: 32px;
     }
-    .hero-actions { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 44px; }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 36px; }
     .btn {
-      display: inline-flex; align-items: center;
-      min-height: 58px; padding: 0 25px;
-      font-size: 1.1rem; font-weight: 400; text-decoration: none;
-      border: 1px solid transparent;
+      display: inline-flex; align-items: center; min-height: 58px; padding: 0 25px;
+      font-size: 1.1rem; font-weight: 400; text-decoration: none; border: 1px solid transparent;
     }
     .btn-solid { background: #f8fafc; color: var(--ink); }
     .btn-solid:hover { background: var(--white); }
@@ -123,101 +97,56 @@
     .btn-outline:hover { background: rgba(255, 255, 255, 0.12); }
     .hero-art { justify-self: end; width: 100%; max-width: 600px; }
 
-    /* ---------- Logo strip ---------- */
-    .logos { background: var(--white); border-bottom: 1px solid var(--line); }
-    .logos .wrap { padding-block: 64px 76px; }
-    .logos-label {
-      text-align: center; font-size: 0.95rem; font-weight: 400;
-      letter-spacing: 0.16em; text-transform: uppercase; color: var(--muted);
-    }
-    .logo-row {
-      list-style: none; padding: 0; margin: 52px auto 0; max-width: 1180px;
-      display: flex; flex-wrap: wrap; justify-content: center;
-      gap: 56px 72px; align-items: center;
-    }
-    .logo-row img { width: min(var(--w), 42vw); }
-
-    /* ---------- Shared section layout ---------- */
+    /* Shared */
     .section { padding-block: 120px; }
     .section-soft { background: var(--soft); }
     .eyebrow {
       display: flex; align-items: center; gap: 22px;
-      font-size: 0.9rem; font-weight: 600;
-      letter-spacing: 0.2em; text-transform: uppercase; color: var(--label);
+      font-family: var(--mono); font-size: 0.85rem; font-weight: 500;
+      letter-spacing: 0.16em; text-transform: uppercase; color: var(--label);
       margin-bottom: 40px;
     }
     .eyebrow .rule { width: 50px; height: 1px; background: var(--label); }
-    .split {
-      display: grid; grid-template-columns: 1fr 1fr; gap: 64px; align-items: start;
-    }
+    .split { display: grid; grid-template-columns: 1fr 1fr; gap: 64px; align-items: start; }
     .split h2 {
-      font-size: clamp(2rem, 3.4vw, 2.75rem);
-      font-weight: 500; line-height: 1.15; letter-spacing: -0.025em;
-      max-width: 12em;
+      font-size: clamp(2rem, 3.4vw, 2.75rem); font-weight: 500;
+      line-height: 1.15; letter-spacing: -0.025em; max-width: 12em;
     }
-    .split .copy p {
-      font-size: 1.3rem; font-weight: 300; line-height: 1.6; color: var(--muted);
-    }
+    .split .copy p { font-size: 1.3rem; font-weight: 300; line-height: 1.6; color: var(--muted); }
 
-    .nowrap { white-space: nowrap; }
-
-    /* ---------- Card grids ---------- */
+    /* Card grid */
     .cells {
-      display: grid; margin-top: 80px;
+      display: grid; margin-top: 80px; grid-template-columns: repeat(3, 1fr);
       border-top: 1px solid var(--line); border-left: 1px solid var(--line);
     }
     .cells > * { border-right: 1px solid var(--line); border-bottom: 1px solid var(--line); }
-    .cells-3 { grid-template-columns: repeat(3, 1fr); }
-    .cells-2 { grid-template-columns: repeat(2, 1fr); }
     .cell { background: var(--white); padding: 40px 40px 48px; }
     .cell h3 { font-size: 1.25rem; font-weight: 500; letter-spacing: -0.01em; }
     .cell p { margin-top: 16px; font-size: 1.07rem; font-weight: 300; line-height: 1.65; color: var(--muted); }
 
-    /* ---------- Workflow steps ---------- */
-    .steps {
-      list-style: none; padding: 0; margin: 80px 0 0;
-      display: grid; grid-template-columns: repeat(5, 1fr);
-      border-top: 1px solid var(--line);
+    /* Process */
+    .steps { list-style: none; padding: 0; margin: 80px 0 0; border-top: 1px solid var(--ink); }
+    .steps li {
+      display: grid; grid-template-columns: 72px 220px 1fr 300px;
+      gap: 24px; align-items: baseline; padding: 28px 0; border-bottom: 1px solid var(--line);
     }
-    .steps li { padding: 36px 28px 0 0; }
-    .steps .num { font-size: 1rem; font-weight: 600; color: var(--label); letter-spacing: 0.08em; }
-    .steps h3 { margin-top: 18px; font-size: 1.25rem; font-weight: 500; letter-spacing: -0.01em; }
-    .steps p { margin-top: 12px; font-size: 1.02rem; font-weight: 300; line-height: 1.6; color: var(--muted); }
+    .steps .num { font-size: 0.95rem; font-weight: 500; color: var(--label); letter-spacing: 0.04em; }
+    .steps h3 { font-size: 1.25rem; font-weight: 500; letter-spacing: -0.01em; }
+    .steps p { font-size: 1.05rem; font-weight: 300; line-height: 1.6; color: var(--muted); }
+    .steps .out { font-size: 0.95rem; line-height: 1.5; color: var(--ink); }
+    .steps .out span {
+      display: block; margin-bottom: 2px; color: var(--label);
+      letter-spacing: 0.1em; text-transform: uppercase; font-size: 0.72rem;
+    }
 
-    /* ---------- Past clients ---------- */
-    .client {
-      background: var(--white); border: 1px solid var(--line);
-      padding: 48px 44px 52px;
-      display: flex; flex-direction: column;
-    }
-    .client-mark {
-      height: 64px; display: flex; align-items: center;
-    }
-    .client-mark img { height: 64px; width: auto; max-width: 260px; object-fit: contain; object-position: left center; }
-    .client-name {
-      font-size: 1.35rem; font-weight: 500; letter-spacing: -0.01em; line-height: 1.2;
-    }
-    .client p.desc {
-      margin-top: 24px; font-size: 1.12rem; font-weight: 300; line-height: 1.6; color: var(--muted);
-    }
-    .metrics {
-      list-style: none; padding: 0; margin: 32px 0 0;
-      border-top: 1px solid var(--line);
-    }
-    .metrics li {
-      display: flex; justify-content: space-between; align-items: baseline; gap: 24px;
-      padding: 16px 0; border-bottom: 1px solid var(--line);
-      font-size: 1.05rem; color: var(--muted); font-weight: 300;
-    }
-    .metrics strong { font-weight: 600; color: var(--ink); white-space: nowrap; }
+    /* Security */
+    .security-list { margin-top: 80px; }
 
-    /* ---------- Client carousel ---------- */
+    /* Client carousel */
     .carousel { margin-top: 80px; }
     .carousel-track {
-      display: flex; gap: 24px;
-      overflow-x: auto; scroll-snap-type: x mandatory;
-      scrollbar-width: none; -ms-overflow-style: none;
-      padding-bottom: 4px;
+      display: flex; gap: 24px; overflow-x: auto; scroll-snap-type: x mandatory;
+      scrollbar-width: none; -ms-overflow-style: none; padding-bottom: 4px;
     }
     .carousel-track::-webkit-scrollbar { display: none; }
     .carousel-track:focus-visible { outline-offset: 6px; }
@@ -232,32 +161,46 @@
     .carousel-btn:hover { background: var(--soft); }
     .carousel-btn svg { width: 24px; height: 24px; }
 
-    /* ---------- Team ---------- */
-    .disciplines {
-      margin-top: 80px;
-      border-top: 1px solid var(--line); border-bottom: 1px solid var(--line);
-      display: grid; grid-template-columns: repeat(3, 1fr);
-      list-style: none; padding: 0;
+    .client {
+      background: var(--white); border: 1px solid var(--line);
+      padding: 48px 44px 52px; display: flex; flex-direction: column;
     }
-    .disciplines li {
-      text-align: center; padding: 56px 16px;
-      font-size: 1.05rem; font-weight: 600;
-      letter-spacing: 0.2em; text-transform: uppercase; color: var(--label);
+    .client-mark { height: 64px; display: flex; align-items: center; }
+    .client-mark img { height: 64px; width: auto; max-width: 260px; object-fit: contain; object-position: left center; }
+    .client-name { font-size: 1.35rem; font-weight: 500; letter-spacing: -0.01em; line-height: 1.2; }
+    .client p.desc { margin-top: 24px; font-size: 1.12rem; font-weight: 300; line-height: 1.6; color: var(--muted); }
+    .metrics { list-style: none; padding: 0; margin: 32px 0 0; border-top: 1px solid var(--line); }
+    .metrics li {
+      display: flex; justify-content: space-between; align-items: baseline; gap: 24px;
+      padding: 16px 0; border-bottom: 1px solid var(--line);
+      font-size: 1.05rem; color: var(--muted); font-weight: 300;
+    }
+    .metrics strong { font-weight: 600; color: var(--ink); white-space: nowrap; }
+
+    /* Team */
+    .certified {
+      margin-top: 40px; padding: 22px 26px; background: var(--soft);
+      display: grid; grid-template-columns: 240px 1fr; gap: 24px; align-items: baseline;
+    }
+    .certified .label {
+      font-family: var(--mono); font-size: 0.8rem; font-weight: 500;
+      letter-spacing: 0.14em; text-transform: uppercase; color: var(--muted);
+    }
+    .certified p {
+      font-size: 1.05rem; font-weight: 300; font-style: italic; line-height: 1.6;
+      color: var(--muted); max-width: 40em;
     }
 
-    /* ---------- Contact ---------- */
+    /* Contact */
     .contact { background: var(--night); color: var(--white); padding-block: 120px; }
-    .contact h2 {
-      font-size: clamp(2.2rem, 4vw, 3.2rem);
-      font-weight: 500; letter-spacing: -0.025em; line-height: 1.1;
-    }
+    .contact h2 { font-size: clamp(2.2rem, 4vw, 3.2rem); font-weight: 500; letter-spacing: -0.025em; line-height: 1.1; }
     .contact p { margin-top: 28px; max-width: 26em; font-size: 1.25rem; font-weight: 300; color: #d7dde4; }
     .contact-actions { margin-top: 48px; display: flex; flex-wrap: wrap; align-items: center; gap: 24px; }
     .contact .btn-solid { color: var(--ink); }
     .contact-email { color: var(--white); font-size: 1.25rem; text-decoration: none; }
     .contact-email:hover { text-decoration: underline; text-underline-offset: 4px; }
 
-    /* ---------- Footer ---------- */
+    /* Footer */
     .site-footer { background: var(--white); border-top: 1px solid var(--line); }
     .site-footer .wrap {
       display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 24px;
@@ -266,7 +209,7 @@
     .site-footer a { color: var(--muted); }
     .site-footer a:hover { color: var(--ink); }
 
-    /* ---------- Responsive ---------- */
+    /* Responsive */
     @media (max-width: 960px) {
       .hero .wrap { grid-template-columns: 1fr; min-height: 0; padding-block: 64px; }
       .hero-art { display: none; }
@@ -274,26 +217,22 @@
       .hero .wrap > div:first-child { text-align: center; }
       .hero h1, .hero-lede { margin-inline: auto; }
       .split { grid-template-columns: 1fr; gap: 28px; }
-      .cells-3 { grid-template-columns: 1fr 1fr; }
-      .steps { grid-template-columns: 1fr 1fr; row-gap: 48px; }
+      .cells { grid-template-columns: 1fr 1fr; }
       .section { padding-block: 88px; }
       .contact { padding-block: 88px; }
+      .steps li { grid-template-columns: 56px 1fr; row-gap: 8px; }
+      .steps p, .steps .out { grid-column: 2; }
+      .steps .out { margin-top: 8px; }
     }
     @media (max-width: 640px) {
       .bar { grid-template-columns: 1fr auto; padding-block: 12px; }
-      .nav { order: 3; grid-column: 1 / -1; justify-content: space-between; gap: 12px; }
-      .nav a { font-size: 1rem; }
-      .cells-3, .cells-2 { grid-template-columns: 1fr; }
-      .carousel-track .slide { flex-basis: 100%; }
+      .nav { order: 3; grid-column: 1 / -1; justify-content: space-between; gap: 8px; flex-wrap: wrap; }
+      .nav a { font-size: 0.95rem; }
+      .cells { grid-template-columns: 1fr; }
       .cell { padding: 30px 24px 34px; }
       .client { padding: 36px 26px 40px; }
-      .steps { grid-template-columns: 1fr; }
-      .disciplines { grid-template-columns: 1fr; }
-      .disciplines li { padding: 28px 16px; border-bottom: 1px solid var(--line); }
-      .disciplines li:last-child { border-bottom: 0; }
-      .logo-row { gap: 40px 40px; margin-top: 40px; }
-    }
-  </style>
+      .carousel-track .slide { flex-basis: 100%; }
+    </style>
 </head>
 
 <body id="top">
@@ -303,9 +242,11 @@
     <div class="wrap bar">
       <a class="brand" href="#top">Slate &amp; Co.</a>
       <nav class="nav" aria-label="Primary">
-        <a href="#ai-solutions">AI Solutions</a>
-        <a href="#workflow">Workflow</a>
-        <a href="#clients">Clients</a>
+        <a href="#solutions">Solutions</a>
+        <a href="#process">Process</a>
+        <a href="#security">Security</a>
+        <a href="#work">Clients</a>
+        <a href="#team">Team</a>
       </nav>
       <a class="btn-contact" href="mailto:info@slateand.co">Contact</a>
     </div>
@@ -316,11 +257,11 @@
     <section class="hero" aria-labelledby="hero-title">
       <div class="wrap">
         <div>
-         
-          <h1 id="hero-title">AI &amp; automation built for results.</h1>
-          <p class="hero-lede">We help real estate, financial services, and manufacturing firms put AI to work.</p>
+          <p class="hero-eyebrow">AI Solutions Engineering</p>
+          <h1 id="hero-title">Technical solutions, from first call to handoff.</h1>
+          <p class="hero-lede">We scope, design, and build software and AI systems that fit how your team already works, then hand them off so you can run them.</p>
           <div class="hero-actions">
-            <a class="btn btn-solid" href="#workflow">See the workflow</a>
+            <a class="btn btn-solid" href="#process">See how we work</a>
             <a class="btn btn-outline" href="mailto:info@slateand.co">Contact</a>
           </div>
         </div>
@@ -329,71 +270,55 @@
       </div>
     </section>
 
-    <!-- Logo strip -->
-    <section class="logos" aria-labelledby="logos-title">
+    <!-- 01 Solutions -->
+    <section class="section section-soft" id="solutions" aria-labelledby="solutions-title">
       <div class="wrap">
-        <h2 class="logos-label" id="logos-title">Companies our teammates have formerly worked with</h2>
-        <ul class="logo-row">
-          <li><img src="assets/logos/brookfield.png" style="--w:218px" width="319" height="87" alt="Brookfield Asset Management"></li>
-          <li><img src="assets/logos/pgim.png" style="--w:190px" width="400" height="128" alt="PGIM"></li>
-          <li><img src="assets/logos/morgan-stanley.png" style="--w:240px" width="480" height="93" alt="Morgan Stanley"></li>
-          <li><img src="assets/logos/harrison-street.png" style="--w:240px" width="480" height="88" alt="Harrison Street Asset Management"></li>
-          <li><img src="assets/logos/ares.png" style="--w:190px" width="400" height="126" alt="Ares"></li>
-          <li><img src="assets/logos/jpmorgan.png" style="--w:240px" width="318" height="66" alt="J.P. Morgan"></li>
-          <li><img src="assets/logos/bank-of-america-merrill-lynch.png" style="--w:228px" width="460" height="120" alt="Bank of America Merrill Lynch"></li>
-          <li><img src="assets/logos/Intuit-Logo-2016.png" style="--w:200px" alt="Intuit"></li>
-        </ul>
-      </div>
-    </section>
-
-    <!-- 01 AI Solutions -->
-    <section class="section section-soft" id="ai-solutions" aria-labelledby="ai-title">
-      <div class="wrap">
-        <div class="eyebrow"><span>01</span><span class="rule" aria-hidden="true"></span><span>AI Solutions</span></div>
+        <div class="eyebrow"><span>01</span><span class="rule" aria-hidden="true"></span><span>Solutions</span></div>
         <div class="split">
-          <h2 id="ai-title">AI built by people who know real estate, financial <span class="nowrap">services, and manufacturing.</span></h2>
+          <h2 id="solutions-title">Solutions designed around your systems, data, and users.</h2>
           <div class="copy">
-            <p>We speak your language, from data pipelines to reporting. So we build tools your team will actually use.</p>
+            <p>We connect to what you already run, prototype the risky parts early, and build production systems your team can maintain.</p>
           </div>
         </div>
 
-        <div class="cells cells-3">
+        <div class="cells">
           <div class="cell">
-            <h3>AI strategy &amp; roadmaps</h3>
-            <p>Find where AI creates real value, and what to build first.</p>
+            <h3>Solution design</h3>
+            <p>Architecture, integration plans, and technical trade-offs documented before anything gets built.</p>
           </div>
           <div class="cell">
-            <h3>AI environment setup</h3>
-            <p>Secure, compliant AI workspaces for your team and data.</p>
+            <h3>Proof of concept</h3>
+            <p>A working prototype on your real data to validate feasibility and value quickly.</p>
           </div>
           <div class="cell">
-            <h3>Custom AI tools</h3>
-            <p>Purpose-built assistants trained around your workflows.</p>
+            <h3>Systems integration</h3>
+            <p>Connect APIs, databases, and the tools your teams use every day.</p>
           </div>
           <div class="cell">
-            <h3>Dashboards &amp; visualizations</h3>
-            <p>Live views of your operations and key metrics.</p>
+            <h3>AI agents &amp; assistants</h3>
+            <p>Claude-powered assistants with tool use, grounded in your documents and systems.</p>
           </div>
           <div class="cell">
-            <h3>Workflow automation</h3>
-            <p>Document parsing, data extraction, and reporting.</p>
+            <h3>Data pipelines</h3>
+            <p>Parse, validate, and route data into the places people need it.</p>
           </div>
           <div class="cell">
-            <h3>Live-service applications</h3>
-            <p>Tools that run your workflow on your schedule.</p>
+            <h3>Internal tools &amp; dashboards</h3>
+            <p>Purpose-built applications and live views for the teams that use them.</p>
           </div>
         </div>
+
       </div>
     </section>
 
-    <!-- 02 Workflow -->
-    <section class="section" id="workflow" aria-labelledby="workflow-title">
+    <!-- 02 Process -->
+    <section class="section" id="process" aria-labelledby="process-title">
       <div class="wrap">
-        <div class="eyebrow"><span>02</span><span class="rule" aria-hidden="true"></span><span>Workflow</span></div>
+        <div class="eyebrow"><span>02</span><span class="rule" aria-hidden="true"></span><span>Process</span></div>
         <div class="split">
-          <h2 id="workflow-title">Start with one workflow.</h2>
+          <h2 id="process-title">Start with one problem.</h2>
           <div class="copy">
-            <p>Pick the process that costs your team the most time. We map it, automate it, and measure the results.</p>
+            <p>We begin with the problem that costs your team the most time or risk. Every step ends with a defined deliverable, so you always know where the project stands.</p>
           </div>
         </div>
 
@@ -401,38 +326,95 @@
           <li>
             <span class="num">01</span>
             <h3>Discovery</h3>
-            <p>Learn how your team works today.</p>
+            <p>Slate learns how your team works today: stakeholders, systems, and pain points.</p>
+            <div class="out"><span>Output</span>Discovery brief</div>
           </li>
           <li>
             <span class="num">02</span>
             <h3>Map</h3>
-            <p>Document the workflow and where the time goes.</p>
+            <p>Slate documents the workflow end to end and where the time and risk sit.</p>
+            <div class="out"><span>Output</span>Workflow map &amp; baseline</div>
           </li>
           <li>
             <span class="num">03</span>
-            <h3>Build</h3>
-            <p>Design and build the tool with your team.</p>
+            <h3>Scope &amp; evaluate</h3>
+            <p>Slate defines success up front: target metrics and an evaluation set built from your real data.</p>
+            <div class="out"><span>Output</span>Evaluation criteria</div>
           </li>
           <li>
             <span class="num">04</span>
-            <h3>Measure</h3>
-            <p>Set clear metrics and track real results.</p>
+            <h3>Architect</h3>
+            <p>Slate designs the integrations, data flow, security boundaries, and guardrails.</p>
+            <div class="out"><span>Output</span>Solution architecture</div>
           </li>
           <li>
             <span class="num">05</span>
+            <h3>Build &amp; test</h3>
+            <p>Slate builds the solution with your team, then tests it against the evaluation criteria.</p>
+            <div class="out"><span>Output</span>Tested release &amp; eval report</div>
+          </li>
+          <li>
+            <span class="num">06</span>
             <h3>Refine</h3>
-            <p>Improve the tool based on what the data shows.</p>
+            <p>Slate improves the solution based on eval results and real usage.</p>
+            <div class="out"><span>Output</span>Tuned production release</div>
+          </li>
+          <li>
+            <span class="num">07</span>
+            <h3>Handoff</h3>
+            <p>Slate transfers code, documentation, and training so your team owns and operates the solution.</p>
+            <div class="out"><span>Output</span>Docs, training &amp; runbooks</div>
           </li>
         </ol>
       </div>
     </section>
 
-    <!-- 03 Clients -->
-    <section class="section section-soft" id="clients" aria-labelledby="clients-title">
+    <!-- 03 Security -->
+    <section class="section section-soft" id="security" aria-labelledby="security-title">
       <div class="wrap">
-        <div class="eyebrow"><span>03</span><span class="rule" aria-hidden="true"></span><span>Clients</span></div>
+        <div class="eyebrow"><span>03</span><span class="rule" aria-hidden="true"></span><span>Security, Privacy &amp; Compliance</span></div>
         <div class="split">
-          <h2 id="clients-title">Results for past clients.</h2>
+          <h2 id="security-title">Security and compliance are part of the design.</h2>
+          <div class="copy">
+            <p>We address security, privacy, and compliance from the first discovery call, not as a step added at the end.</p>
+          </div>
+        </div>
+
+        <div class="cells">
+          <div class="cell">
+            <h3>Data privacy</h3>
+            <p>We use only the data a solution needs. Your data is not used to train models.</p>
+          </div>
+          <div class="cell">
+            <h3>Access control</h3>
+            <p>Least-privilege access, scoped credentials, and secrets kept out of code.</p>
+          </div>
+          <div class="cell">
+            <h3>Deployment &amp; retention</h3>
+            <p>We deploy in your approved environment and configure retention to your policy.</p>
+          </div>
+          <div class="cell">
+            <h3>Human in the loop</h3>
+            <p>Review gates on high-stakes outputs, so a person approves what matters.</p>
+          </div>
+          <div class="cell">
+            <h3>Auditability</h3>
+            <p>Logging of inputs, tool calls, and outputs so every result can be traced.</p>
+          </div>
+          <div class="cell">
+            <h3>Compliance alignment</h3>
+            <p>We work within your existing frameworks and support vendor due diligence and security reviews.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 04 Clients -->
+    <section class="section" id="work" aria-labelledby="work-title">
+      <div class="wrap">
+        <div class="eyebrow"><span>04</span><span class="rule" aria-hidden="true"></span><span>Clients</span></div>
+        <div class="split">
+          <h2 id="work-title">Results for past clients.</h2>
           <div class="copy">
             <p>Automation projects we have delivered and the time they return every month.</p>
           </div>
@@ -487,30 +469,30 @@
       </div>
     </section>
 
-    <!-- 04 Team -->
+    <!-- 05 Team -->
     <section class="section section-soft" id="team" aria-labelledby="team-title">
       <div class="wrap">
-        <div class="eyebrow"><span>04</span><span class="rule" aria-hidden="true"></span><span>Team</span></div>
+        <div class="eyebrow"><span>05</span><span class="rule" aria-hidden="true"></span><span>Team</span></div>
         <div class="split">
-          <h2 id="team-title">Institutional experience. Startup speed.</h2>
+          <h2 id="team-title">Software, finance, and real estate backgrounds.</h2>
           <div class="copy">
-            <p>Our teammates have worked across real estate, finance, and software engineering at firms like Bank of America, Merrill Lynch, and Intuit.</p>
+            <p>Every teammate has worked as a software engineer, in finance, or in real estate, and brings that context to your project.</p>
           </div>
         </div>
 
-        <ul class="disciplines">
-          <li>Real Estate</li>
-          <li>Finance</li>
-          <li>Software Engineering</li>
-        </ul>
+        <div class="certified">
+          <span class="label">Certification</span>
+          <p>Every member of our team is Claude certified. The people scoping your project are the same people building it.</p>
+        </div>
+
       </div>
     </section>
 
     <!-- Contact -->
     <section class="contact" id="contact" aria-labelledby="contact-title">
       <div class="wrap">
-        <h2 id="contact-title">Let’s start with one workflow.</h2>
-        <p>Exploring AI for your firm? Reach out and we’ll get back to you.</p>
+        <h2 id="contact-title">Let’s scope one problem.</h2>
+        <p>Tell us the workflow that costs your team the most time. We’ll come back with a plan and success criteria.</p>
         <div class="contact-actions">
           <a class="btn btn-solid" href="mailto:info@slateand.co">Contact</a>
           <a class="contact-email" href="mailto:info@slateand.co">info@slateand.co</a>
@@ -523,7 +505,7 @@
     <div class="wrap">
       <span>© 2026 Slate &amp; Co.</span>
       <a href="mailto:info@slateand.co">info@slateand.co</a>
-      <span>AI · Real Estate · Financial Services · Manufacturing</span>
+      <span>Solutions Engineering</span>
     </div>
   </footer>
   <script>
